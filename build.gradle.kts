@@ -8,7 +8,7 @@ plugins {
   id("com.ncorti.ktfmt.gradle") version "0.26.0"
 
   // Benchmarking
-  id("org.jetbrains.kotlinx.benchmark") version "0.4.16"
+  id("org.jetbrains.kotlinx.benchmark") version "0.4.17"
   kotlin("plugin.allopen") version "2.3.20"
 
   // Testing
